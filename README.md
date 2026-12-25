@@ -7,7 +7,7 @@ Clients from 1.20.5 onwards support transfers themselves. ViaProxy already handl
 
 ## Installation
 
-Put the jar into the `plugins` folder of ViaProxy 3.5.1 or newer and restart ViaProxy. There is nothing to configure.
+Put the jar into the `plugins` folder of ViaProxy 3.4.8 or newer and restart ViaProxy. There is nothing to configure.
 
 If the servers don't all run the same version, set ViaProxy's server version to `Auto Detect (1.7+ servers)`. A fixed version is also used for the server the player is transferred to.
 

@@ -3,7 +3,7 @@ plugins {
 }
 
 group = "seamlesstransfer"
-version = "1.0.0"
+version = "1.0.1"
 
 repositories {
     // The ViaProxy release jar already bundles every library the plugin compiles against
@@ -22,7 +22,7 @@ repositories {
 }
 
 dependencies {
-    compileOnly "ViaVersion:ViaProxy:3.5.1@jar"
+    compileOnly "ViaVersion:ViaProxy:3.4.8@jar"
 }
 
 tasks.withType(JavaCompile).configureEach {
