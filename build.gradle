@@ -1,0 +1,39 @@
+plugins {
+    id "java"
+}
+
+group = "seamlesstransfer"
+version = "1.0.0"
+
+repositories {
+    // The ViaProxy release jar already bundles every library the plugin compiles against
+    ivy {
+        url = "https://github.com"
+        patternLayout {
+            artifact "[organisation]/[module]/releases/download/v[revision]/[module]-[revision].[ext]"
+        }
+        metadataSources {
+            artifact()
+        }
+        content {
+            includeModule "ViaVersion", "ViaProxy"
+        }
+    }
+}
+
+dependencies {
+    compileOnly "ViaVersion:ViaProxy:3.5.1@jar"
+}
+
+tasks.withType(JavaCompile).configureEach {
+    options.encoding = "UTF-8"
+    options.release = 17
+}
+
+processResources {
+    def pluginVersion = project.version
+    inputs.property "version", pluginVersion
+    filesMatching("viaproxy.yml") {
+        expand "version": pluginVersion
+    }
+}

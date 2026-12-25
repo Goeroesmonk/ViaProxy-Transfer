@@ -1,0 +1,5 @@
+name: "SeamlessTransfer"
+author: "SeamlessTransfer"
+version: "${version}"
+main: "seamlesstransfer.SeamlessTransferPlugin"
+min-version: "3.5.1"
