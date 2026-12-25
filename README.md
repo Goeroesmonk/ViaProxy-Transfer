@@ -14,3 +14,7 @@ If the servers don't all run the same version, set ViaProxy's server version to 
 ## Building
 
 Run `gradle build` with JDK 17 or newer. The jar ends up in `build/libs`.
+
+## License
+
+GPL-3.0, see [LICENSE](LICENSE). If you distribute this plugin or a modified version of it, you have to share the source code under the same license.
